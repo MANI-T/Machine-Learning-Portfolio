@@ -56,57 +56,6 @@ This repository contains my Machine Learning learning journey, hands-on projects
 - ROC-AUC
 - Confusion Matrix
 
-### MLOps & Deployment
-- MLflow
-- Docker
-- Airflow
-- CI/CD
-- Model Monitoring
-- Cloud Deployment
-
----
-
-## Repository Structure
-
-Machine-Learning/
-│
-├── Data-Preprocessing/
-├── EDA/
-├── Supervised-Learning/
-├── Unsupervised-Learning/
-├── Deep-Learning/
-├── MLOps/
-├── Projects/
-└── Interview-Preparation/
-
----
-
-## Featured Projects
-
-- Customer Churn Prediction
-- House Price Prediction
-- Demand Forecasting
-- Fraud Detection
-- Recommendation Systems
-- Image Classification
-- NLP Applications
-
----
-
-## Tools & Technologies
-
-- Python
-- Pandas
-- NumPy
-- Scikit-Learn
-- TensorFlow
-- PyTorch
-- MLflow
-- Airflow
-- Docker
-- AWS / Azure / GCP
-
----
 
 ## Learning Outcomes
 
@@ -114,8 +63,6 @@ Machine-Learning/
 - Feature engineering and model optimization
 - Productionizing ML solutions
 - Understanding real-world business use cases
-
----
 
 ## Author
 
